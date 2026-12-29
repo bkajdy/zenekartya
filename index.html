@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="hu"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Zenekártya">
+<meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="theme-color" content="#000000">
+<meta name="robots" content="noindex"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<title>Zenekártya</title><link rel="stylesheet" href="style.css"></head><body>
+<main>
+ <section id="s-login" hidden><h1>Zenekártya</h1><p>Lépj be egyszer a Spotify-fiókoddal. Premium előfizetés kell hozzá.</p><button id="login" class="big">Belépés Spotifyjal</button></section>
+ <section id="s-home" hidden><h1>Zenekártya</h1><button id="scan" class="big">Kártya beolvasása</button><p id="outline"></p><button id="pick" class="link">Hol szóljon?</button></section>
+ <section id="s-scan" hidden><div class="cam"><video id="video" playsinline muted></video><i></i></div><p>Tartsd a kamerát a QR-kód fölé.</p><button id="cancel" class="link">Mégse</button></section>
+ <section id="s-play" hidden><div id="disc" class="disc"><button id="toggle" aria-label="Szünet"></button></div><p id="time" aria-live="off"></p>
+  <button id="restart" class="link">Elölről</button><button id="next" class="big">Következő kártya</button></section>
+ <section id="s-dev" hidden><h1>Hol szóljon?</h1><div id="devs"></div><p class="small">Tévén vagy más eszközön a képernyő kiírhatja a dal címét, azt takarjátok el. Ha nem látszik az eszköz, nyisd meg rajta a Spotifyt, és frissíts.</p><button id="refresh" class="link">Frissítés</button><button id="back" class="link">Vissza</button><button id="logout" class="link">Kijelentkezés</button></section>
+</main><p id="msg" role="alert" hidden></p>
+<script src="config.js"></script><script src="cards.js"></script><script src="jsQR.js"></script><script src="scan.js"></script><script src="app.js"></script></body></html>
